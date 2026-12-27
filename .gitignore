@@ -1,0 +1,11 @@
+# Track native SOLIDWORKS documents in all project folders.
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!*.[Ss][Ll][Dd][Pp][Rr][Tt]
+!*.[Ss][Ll][Dd][Aa][Ss][Mm]
+!*.[Ss][Ll][Dd][Dd][Rr][Ww]
+
+# Exclude SOLIDWORKS lock files even when they use a native extension.
+~$*
